@@ -1,6 +1,6 @@
 ---
 name: delegate
-description: Use $delegate to assign scoped work to subagents, choosing a model and bounded reasoning effort for each deliverable.
+description: Use whenever the user asks to delegate work or launch subagents, including “delegate 6.3”, “use agents”, “делегируй” and “подключи агентов”. Default to GPT-6.3 Astra with effort matched to the task.
 ---
 
 # Delegate
@@ -9,13 +9,13 @@ Keep simple work local when delegation is optional. Treat `$delegate` as an expl
 
 ## Choose the assignment
 
-Use the smallest model and effort that fit the deliverable. Apply explicit user settings first and fill in missing settings from these defaults.
+Default to GPT-6.3 Astra. Resolve “6.3” to `gpt-6.3-astra`. Choose the lowest effort that fits the deliverable. Apply explicit user settings first and fill in missing settings from these defaults.
 
 | Work | Model | Effort |
 | --- | --- | --- |
-| Bounded fact gathering, candidate scouting, or mechanical work with a clear check | `gpt-6-luna` | `low` |
-| Focused implementation or debugging with known boundaries and checks | `gpt-6.2-sol` | `medium` |
-| Difficult diagnosis, cross-module changes, or review with significant ambiguity or risk | `gpt-6.2-sol` | `high` |
+| Bounded fact gathering, candidate scouting, or mechanical work with a clear check | `gpt-6.3-astra` | `low` |
+| Focused implementation or debugging with known boundaries and checks | `gpt-6.3-astra` | `medium` |
+| Difficult diagnosis, cross-module changes, or review with significant ambiguity or risk | `gpt-6.3-astra` | `high` |
 
 When `$scout` is requested, use its dedicated read-only workflow and its `gpt-6.1-terra` / `low` default. Keep any explicitly requested scouting model or effort.
 

@@ -17,7 +17,7 @@ This installs all four skills into the project's `.agents/skills/` directory. To
 | Skill | When to use it | Try this prompt |
 | --- | --- | --- |
 | [scout](skills/scout/SKILL.md) | Trace one source question with a read-only Terra low worker. Get an answer with file and line evidence. | `$scout Where does the CLI choose its config file when I omit the flag?` |
-| [delegate](skills/delegate/SKILL.md) | Let the agent choose Luna low for mechanical work, Sol medium for focused implementation, or Sol high for difficult diagnosis. | `$delegate Fix the config parser so it reports an empty port value. Add a regression test and run the parser tests.` |
+| [delegate](skills/delegate/SKILL.md) | Delegate to GPT-6.3 Astra with low effort for mechanical work, medium for focused implementation, or high for difficult diagnosis. | `$delegate Fix the config parser so it reports an empty port value. Add a regression test and run the parser tests.` |
 | [delegate-sol](skills/delegate-sol/SKILL.md) | Send a task directly to GPT‑6.2 Sol. Medium reasoning is the default. | `$delegate-sol Review the staged parser change for regressions. Cite any finding and leave the files untouched.` |
 | [context-audit](skills/context-audit/SKILL.md) | See which instructions loaded for a session, what overlaps, and how many tokens a proposed edit could save. | `$context-audit Which instructions loaded during this session? Suggest one safe cut and estimate the savings.` |
 
